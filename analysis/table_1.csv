@@ -1,0 +1,15 @@
+,,Approved [%],Approved [%],Improved [%],Improved [%]
+version,,Submitted,Post-submission,Submitted,Post-submission
+set,search,,,,
+0_noise,Accuracy,100.0,100.0,24.0,24.0
+0_noise,Feature,100.0,100.0,100.0,100.0
+0_noise,Accuracy and Feature,100.0,100.0,100.0,100.0
+25_noise,Accuracy,100.0,96.0,8.0,4.2
+25_noise,Feature,100.0,88.0,100.0,100.0
+25_noise,Accuracy and Feature,92.0,88.0,95.7,100.0
+50_noise,Accuracy,100.0,100.0,8.0,40.0
+50_noise,Feature,100.0,100.0,100.0,100.0
+50_noise,Accuracy and Feature,100.0,96.0,32.0,50.0
+75_noise,Accuracy,92.0,100.0,69.6,48.0
+75_noise,Feature,96.0,100.0,100.0,100.0
+75_noise,Accuracy and Feature,100.0,100.0,36.0,80.0
