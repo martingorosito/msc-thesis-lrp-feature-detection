@@ -153,9 +153,9 @@ slow on a CPU.
 
 ## Related repositories
 
-- [LRP_CovidCT_Vs_BrainMRI](https://github.com/martingorosito/LRP_CovidCT_Vs_BrainMRI): the LRP
+- [lrp-brain-mri-vs-covid-ct](https://github.com/martingorosito/lrp-brain-mri-vs-covid-ct): the LRP
   comparison that motivated the thesis question.
-- [EA_Pruning_After_Prune_Training](https://github.com/martingorosito/EA_Pruning_After_Prune_Training):
+- [evolutionary-pruning-after-prune-training](https://github.com/martingorosito/evolutionary-pruning-after-prune-training):
   the evolutionary pruning algorithm this work builds on.
 
 ## Citation
