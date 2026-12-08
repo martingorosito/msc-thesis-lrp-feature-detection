@@ -1,0 +1,12 @@
+# Analysis notebook
+numpy
+pandas
+matplotlib
+jupyter
+
+# Re-running the experiments (submitted/ and post_submission/)
+torch
+torchvision
+pillow
+scikit-image
+split-folders
