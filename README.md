@@ -1,5 +1,7 @@
 # The relationship between the accuracy of a neural network and the importance of detected features
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020330.svg)](https://doi.org/10.5281/zenodo.25020330)
+
 Code, results and report of my M.Sc. Bionics thesis at Hochschule Rhein-Waal (supervisors: Prof. Dr.
 Matthias Krauledat and Prof. Dr. Achim Kehrein; submitted April 2022).
 
@@ -163,6 +165,8 @@ slow on a CPU.
 Gorosito, M. A. (2022). *The relationship between the accuracy of a neural network and the importance
 of detected features: A case study based on the classification of geometric shape images* [Master's
 thesis, Hochschule Rhein-Waal].
+
+The code itself is archived on Zenodo: [10.5281/zenodo.25020330](https://doi.org/10.5281/zenodo.25020330) (all versions).
 
 ## License
 
