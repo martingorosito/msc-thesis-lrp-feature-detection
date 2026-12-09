@@ -1,0 +1,9 @@
+# Generated image datasets (run dataset_creation.py)
+Data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
