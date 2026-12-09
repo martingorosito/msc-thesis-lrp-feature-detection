@@ -1,6 +1,6 @@
 # The relationship between the accuracy of a neural network and the importance of detected features
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020330.svg)](https://doi.org/10.5281/zenodo.25020330)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25020330.svg)](https://doi.org/10.5281/zenodo.25020330) [![tests](https://github.com/martingorosito/msc-thesis-lrp-feature-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/martingorosito/msc-thesis-lrp-feature-detection/actions/workflows/tests.yml)
 
 Code, results and report of my M.Sc. Bionics thesis at Hochschule Rhein-Waal (supervisors: Prof. Dr.
 Matthias Krauledat and Prof. Dr. Achim Kehrein; submitted April 2022).
