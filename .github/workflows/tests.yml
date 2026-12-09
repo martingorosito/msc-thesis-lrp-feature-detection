@@ -1,0 +1,30 @@
+name: tests
+
+# Smoke test: runs the whole pipeline on the synthetic toy data with reduced settings,
+# to check that the code still runs with current library versions. It does not
+# reproduce the paper's results.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 1 * *"   # monthly, to catch breaking changes in dependencies
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install numpy pandas matplotlib pyyaml nbconvert ipykernel  # analysis only; the experiments need torch
+      - name: Check the experiment scripts compile
+        run: python -m py_compile submitted/*.py post_submission/*.py
+      - name: Run notebooks
+        run: python .github/ci/smoke_test.py --notebooks analysis
