@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the thesis below."
+title: "The relationship between the accuracy of a neural network and the importance of detected features: A case study based on the classification of geometric shape images"
+type: software
+authors:
+  - family-names: "Gorosito"
+    given-names: "Martin A."
+    orcid: "https://orcid.org/0009-0000-1613-7253"
+repository-code: "https://github.com/martingorosito/msc-thesis-lrp-feature-detection"
+license: MIT
+preferred-citation:
+  type: thesis
+  title: "The relationship between the accuracy of a neural network and the importance of detected features: A case study based on the classification of geometric shape images"
+  authors:
+    - family-names: "Gorosito"
+      given-names: "Martin A."
+      orcid: "https://orcid.org/0009-0000-1613-7253"
+  year: 2022
+  thesis-type: "Master's thesis (M.Sc. Bionics)"
+  institution:
+    name: "Hochschule Rhein-Waal"
